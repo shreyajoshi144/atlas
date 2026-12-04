@@ -8,7 +8,8 @@ Atlas is a research workspace that keeps the process alongside the result. You a
 Question → Sources → Evidence → Verification → Report → Knowledge
 ```
 
-Built with FastAPI, LangGraph, SQLite, ChromaDB and a dependency-free static frontend. **Live demo:** https://atlas-cite-check.onrender.com (free tier: the first request after idle can take about a minute, and data resets when the app restarts; see [Deployment](#deployment)).
+Built with FastAPI, LangGraph, SQLite, ChromaDB and a dependency-free static frontend. 
+**Live demo:** https://atlas-cite-check.onrender.com (free tier: the first request after idle can take about a minute, and data resets when the app restarts; see [Deployment](#deployment)).
 
 ---
 

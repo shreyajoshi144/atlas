@@ -17,3 +17,6 @@ rapidfuzz>=3.9,<4
 argon2-cffi>=23.1,<26
 python-multipart>=0.0.9,<1
 sentry-sdk>=2,<3
+# FastAPI 0.165 fails on every request with opentelemetry 1.46.0 (get_logger signature change).
+opentelemetry-api<1.46
+opentelemetry-sdk<1.46

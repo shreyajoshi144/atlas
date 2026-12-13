@@ -14,6 +14,7 @@ All notable changes to Atlas. Format follows [Keep a Changelog](https://keepacha
 - `ATLAS_VISIBLE_MODELS` to limit which catalog models the page offers. The Docker image offers two Groq and two Gemini models.
 
 ### Fixed
+- CI failed after OpenTelemetry 1.46.0 broke FastAPI; `opentelemetry-api` and `opentelemetry-sdk` are pinned below 1.46 (2026-12-05).
 - A key written in `.env` with an inline comment was sent with the comment by the provider client, so it was rejected.
 - **Ask Atlas answered with no context on the small-host demo**, because vector indexing is skipped there. When vector search finds nothing it now reads the user's own saved reports from the database (the open case, or the three most recent), scoped to the signed-in user.
 - **All four built-in AtlasBench configurations failed**, because they used `llama-3.3-70b-versatile` and `llama-3.1-8b-instant`, which Groq retired on 2026-08-16. They now use `openai/gpt-oss-120b` and, for the small model, `openai/gpt-oss-20b`. Retired models are no longer offered in the configuration and routing dropdowns.

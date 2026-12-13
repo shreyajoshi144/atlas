@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | Release under test | 2.1.1 |
-| Test dates | Suites re-run 2026-11-25; browser end-to-end last run 2026-11-23 |
+| Test dates | Suites re-run 2026-12-11; browser end-to-end last run 2026-11-23 |
 | Tester | Project owner (no independent tester) |
 | Detail and commands | [Testing and results](../04-testing-and-results.md) |
 | Related | [PRD](01-prd.md) · [Risk register](04-risk-register.md) |
@@ -31,7 +31,7 @@ flowchart TB
     E --> H["Hosted checks<br/>read-only probes of the live site"]
 ```
 
-## 4. Results (2026-11-26)
+## 4. Results (2026-11-26; suite counts unchanged on 2026-12-11)
 
 | Suite | Result |
 |---|---|
@@ -68,7 +68,7 @@ Every requirement in the [PRD](01-prd.md) names the tests that verify it. Covera
 | Live calls to OpenAI, Anthropic and xAI | Tested against fakes only; Groq, Tavily and Gemini were checked live | B-02 |
 | Model quality | No benchmark ran on real models, so there are no rankings | B-02 |
 | Hosted research, sign-up and sign-in after the 2026-11-25 fixes | Verified locally with the same settings; the free instance is slower | B-01 |
-| Browser end-to-end after the menu change | The scripts were updated but Playwright was not installed that day | B-04 |
+| Browser end-to-end after the menu change | The scripts still expect the earlier menu, and Playwright was not installed | B-04 |
 | Python 3.11 and 3.12 | The README supports them; only 3.13 was used | |
 | Load, scale and long-running behaviour | Only the atomic-reservation test exercises concurrency | |
 | A Hugging Face Space | Docker Spaces need a paid plan; the image was built and run locally | |

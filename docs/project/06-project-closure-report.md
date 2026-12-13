@@ -5,7 +5,7 @@
 | Project | Atlas |
 | Owner | Shreya Joshi |
 | Period | 2026-07-02 to 2026-11-25 |
-| Final release | 2.1.1 (2026-11-25) |
+| Final release | 2.1.1 (2026-11-25); later changes to 2026-12-05 are unreleased ([changelog](../CHANGELOG.md)) |
 | Closure status | **Closed with open items.** The product is released and deployed. Full acceptance waits on backlog item B-01. |
 | Related | [Charter](00-project-charter.md) · [PRD](01-prd.md) · [QA report](05-qa-report.md) · [Risks](04-risk-register.md) |
 

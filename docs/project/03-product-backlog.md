@@ -5,7 +5,7 @@ Prioritised with MoSCoW (Must, Should, Could, Won't now). Delivered work is reco
 | | |
 |---|---|
 | Related | [PRD](01-prd.md) · [Roadmap](02-roadmap-and-milestones.md) · [Risks](04-risk-register.md) |
-| Last reviewed | 2026-11-25 (release 2.1.1) |
+| Last reviewed | 2026-12-11 (release 2.1.1 plus unreleased changes) |
 
 ## 1. Open items, in priority order
 

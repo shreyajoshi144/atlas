@@ -12,6 +12,7 @@ This folder is the management record of the Atlas project: why it exists, what w
 | 05 | [QA report](05-qa-report.md) | How was quality checked, with what result, and what was not checked? |
 | 06 | [Project closure report](06-project-closure-report.md) | Did the project meet its objectives, what was learned, what is handed over? |
 | 07 | [Decision log](07-decision-log.md) | Which decisions shaped the product, including what was cut and why? |
+| 08 | [Timeline by month](08-project-timeline.md) | What happened in each month, and how do we know? |
 
 ## The project in one table
 
@@ -30,9 +31,9 @@ These are the reference facts. If another document disagrees with this table, th
 | Model providers | 5 supported in code (Groq, OpenAI, Anthropic, Gemini, xAI). The demo offers 2 Groq and 2 Gemini free-tier models; those four were called for real in local checks. OpenAI, Anthropic and xAI were tested against fakes only |
 | AtlasBench | 8 frozen tasks, 6 deterministic measures, no LLM judge |
 | Grounding evaluation suite | 24 labelled cases |
-| Backend tests | **1,245 passed, 4 skipped**, 0 failed (2026-11-26) |
-| Provider suite | **121** tests, OK (2026-11-25) |
-| Frontend unit tests | **7** files, all pass (2026-11-26) |
+| Backend tests | **1,245 passed, 4 skipped**, 0 failed (2026-12-11) |
+| Provider suite | **121** tests, OK (2026-12-11) |
+| Frontend unit tests | **7** files, all pass (2026-12-11) |
 | Browser end-to-end | Compare 42/42 and Frontend 113/113 on 2026-11-23; **not re-run** after the menu changes of 2026-11-25 and 2026-11-26 |
 | Live model rankings | **None.** Single live questions work, but the 24-case evaluation has not been run to completion on live models, so no ranking exists. |
 | Real users | None. The user personas are hypotheses. |

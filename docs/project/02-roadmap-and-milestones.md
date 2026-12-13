@@ -6,6 +6,8 @@
 
 ## 1. How to read the dates
 
+A month-by-month view with the evidence for each date is in the [project timeline](08-project-timeline.md).
+
 Release dates are the dates of the merging commits in Git. The milestones M1 to M11 and the hardening batches were built between the first commit (2026-07-02) and release 2.0.0 (2026-10-28); the repository was published as a few large commits, so their exact dates were not recorded and are not claimed here.
 
 ## 2. Delivered
@@ -22,7 +24,7 @@ Release dates are the dates of the merging commits in Git. The milestones M1 to 
 | M9 | before 2026-10-28 | Routing and Cost Autopilot | Done |
 | M10 to M11 | before 2026-10-28 | Output arbitration | Done |
 | Hardening: batches 1 to 3, sprints 4 and 5 | before 2026-10-28 | Bounded defect fixes (see [development history](../05-development-history.md)) | Done |
-| Multi-provider Compare | 2026-10-21 (per development history) | Four provider adapters, catalog, 24-case grounding suite | Done |
+| Multi-provider Compare | before 2026-10-28 | Four provider adapters, catalog, 24-case grounding suite | Done |
 | **v2.0.0** Platform v2 | 2026-10-28 | Compare, AtlasBench, routing and auth in one repository; redesigned frontend | Done |
 | **v2.1.0** Production polish | 2026-11-23 | Docker image, CI, security fixes, documentation set, UI redesign (pull request #1) | Done |
 | **v2.1.1** Hosted-deployment fixes | 2026-11-25 | Small-host mode, API docs off in production, scope reduced to five areas, explainer panels | Done; hosted confirmation open (B-01) |
@@ -34,10 +36,10 @@ timeline
     M1 to M11 and hardening : Evaluation, agentic tools, hybrid retrieval
                             : Knowledge Map, Challenge mode, AtlasBench
                             : Routing, arbitration, batches and sprints
-    2026-10-21 : Multi-provider Compare
-    2026-10-28 : v2.0.0 Platform v2
+    2026-10-28 : v2.0.0 Platform v2 with multi-provider Compare
     2026-11-23 : v2.1.0 Production polish, first deploy
     2026-11-25 : v2.1.1 Hosted fixes, five areas
+    2026-11-26 : Unreleased changes, four areas
 ```
 
 ## 3. Forward roadmap

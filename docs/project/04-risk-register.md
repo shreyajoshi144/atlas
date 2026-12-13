@@ -1,6 +1,6 @@
 # Risk and issue register
 
-Likelihood and impact are rated Low, Medium or High. **Score** is likelihood times impact (Low 1, Medium 2, High 3), from 1 to 9. The owner of every item is the project owner (Shreya Joshi), because there is no other team member. Last reviewed 2026-11-25.
+Likelihood and impact are rated Low, Medium or High. **Score** is likelihood times impact (Low 1, Medium 2, High 3), from 1 to 9. The owner of every item is the project owner (Shreya Joshi), because there is no other team member. Last reviewed 2026-12-11.
 
 | | |
 |---|---|
@@ -57,4 +57,5 @@ quadrantChart
 | I-07 | API documentation was public on the live site | 2026-11-25 | Swagger UI was always on | Off in production unless `ENABLE_API_DOCS=true` | Closed |
 | I-09 | Ask Atlas answered with no research context on the demo | 2026-11-26 | Small-host mode skips vector indexing and chat had no other source | Chat reads the user's saved reports when search finds nothing | Closed (verified locally) |
 | I-10 | Every built-in AtlasBench configuration failed | 2026-11-26 | The presets still used two model IDs Groq retired on 2026-08-16; tests used fake models, so they did not catch it | Presets moved to the gpt-oss models; all four verified with real calls | Closed (verified locally) |
+| I-11 | CI failed on `main` | 2026-12-04 | OpenTelemetry 1.46.0, installed unpinned, broke FastAPI | Pinned below 1.46; CI passed on 2026-12-05 | Closed |
 | I-08 | Menu items that could not be demonstrated or explained | 2026-11-25 | Workflow Studio, Runtime & Control, and Compare without keys | Scope reduced (decisions D-12, D-13); explainer panels added | Closed |

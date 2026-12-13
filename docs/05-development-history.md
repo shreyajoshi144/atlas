@@ -4,6 +4,8 @@ Atlas was built in milestones, then hardened in a series of batches and sprints.
 
 ## Timeline
 
+A month-by-month version with the evidence for each date is in the [project timeline](project/08-project-timeline.md).
+
 ```mermaid
 timeline
     title Atlas development
@@ -18,11 +20,11 @@ timeline
     Hardening batches : Batches 1-3 (audit, repair, completion)
                       : Sprint 4 runtime safety
                       : Sprint 5 final hardening
-    2026-10-21 : Multi-provider Compare with grounding suite
-    2026-10-28 : Platform v2 and frontend redesign
-    2026-10-30 : Production polish, CI, security fixes, docs
+    2026-10-28 : Platform v2, multi-provider Compare, frontend redesign
     2026-11-23 : Polish published (PR #1) and deployed to Render
     2026-11-25 : Hosted-deployment fixes, scope reduced to five areas
+    2026-11-26 : Compare merged into AI Playground, scope reduced to four areas
+    2026-12-05 : CI repaired by pinning OpenTelemetry
 ```
 
 ## Phase 1: Living Research Workspace (2026-07-02)
@@ -54,11 +56,11 @@ First complete version (commit "complete Atlas Living Research Workspace"): a re
 
 ## Phase 4: Compare, v2 and redesign
 
-- **Multi-provider Compare (2026-10-21).** Real adapters for OpenAI, xAI, Anthropic and Gemini with a normalised response type, per-attempt timeouts, jittered retries honouring `Retry-After`, an 18-category error taxonomy, a per-provider circuit breaker, concurrency limits, a model and price catalog with verification dates, and a 24-case grounding suite with confidence intervals.
+- **Multi-provider Compare.** Real adapters for OpenAI, xAI, Anthropic and Gemini with a normalised response type, per-attempt timeouts, jittered retries honouring `Retry-After`, an 18-category error taxonomy, a per-provider circuit breaker, concurrency limits, a model and price catalog with verification dates, and a 24-case grounding suite with confidence intervals.
 - **Platform v2 (2026-10-28).** One commit brought multi-provider Compare, AtlasBench, routing and auth into the repository. The same codebase included per-user budgets, admin audit logging, a single-container deployment and a Workflow Studio feature (the last was removed in 2.1.1, see Phase 6).
 - **Frontend redesign.** A from-scratch static frontend: separate public site, auth page and workspace, one design-token file, no framework.
 
-## Phase 5: Production polish (2026-10-30)
+## Phase 5: Production polish (published 2026-11-23)
 
 | Area | Change |
 |---|---|
@@ -82,6 +84,10 @@ The first public deployment, on Render's free tier, exposed problems that local 
 | Research failed; sign-out returned 502; accounts "disappeared" | One research run needed about 870 MB, the instance has 512 MB, so the app was killed and restarted. The free disk is wiped at every restart, so accounts went with it. | Small-host mode (see the [deployment guide](07-deployment.md#small-host-mode-512-mb)): ONNX embeddings, keyword ranking, at most 6 sources, no vector indexing |
 | API documentation was public | Swagger UI was always on | Off in production unless `ENABLE_API_DOCS=true` |
 | Menu items that cannot be demonstrated or explained | Compare needs provider keys the demo does not have; Workflow Studio and Runtime & Control were hard to explain and not needed to tell the story | Scope reduced to five areas: Workflow Studio removed, Runtime & Control folded into AtlasBench. See the [decision log](project/07-decision-log.md). |
+
+## Phase 7: After 2.1.1 (2026-11-26 to 2026-12-05)
+
+Compare was merged into the AI Playground, Groq and free-tier Gemini models were added, and password-reset email was added (see the [changelog](CHANGELOG.md)). On 2026-12-04 CI failed because a new OpenTelemetry release (1.46.0) broke FastAPI. It was pinned below 1.46, and CI passed again on 2026-12-05.
 
 ## What the earlier reports taught
 
